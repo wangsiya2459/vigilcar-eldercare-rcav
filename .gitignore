@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.env
+.env*
+runs/
+private_media/
+local_config.json

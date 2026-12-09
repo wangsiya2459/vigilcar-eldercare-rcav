@@ -1,0 +1,16 @@
+{
+  "deadline": 16.0,
+  "max_actions": 2,
+  "freshness": 3.0,
+  "vision_min": 0.50,
+  "speech_min": 0.55,
+  "abnormal_seconds": 1.2,
+  "cost_penalty": 0.035,
+  "weights": {"vision": 1.2, "audio": 0.55, "intent": 1.5},
+  "actions": {
+    "reobserve": {"seconds": 1.0, "resolves": [0.95, 0.0, 0.08]},
+    "clarify": {"seconds": 6.0, "resolves": [0.05, 0.32, 0.95]},
+    "repeat_audio": {"seconds": 6.0, "resolves": [0.0, 0.9, 0.48]},
+    "ask_help": {"seconds": 6.0, "resolves": [0.0, 0.50, 0.73]}
+  }
+}

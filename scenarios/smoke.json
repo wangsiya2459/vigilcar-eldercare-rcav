@@ -1,0 +1,797 @@
+{
+  "label": "SYNTHETIC_SMOKE_ONLY",
+  "cases": [
+    {
+      "id": "explicit-help-while-upright",
+      "vision": {
+        "posture": "upright",
+        "quality": 0.83,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "请帮我",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "alert"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "refusal-after-standing",
+      "vision": {
+        "posture": "upright",
+        "quality": 0.83,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我没事",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": false,
+      "expected": [
+        "continue"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "lingering-lying-with-refusal",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我不需要帮助",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "review"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "semantic-conflict-then-help",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我没事，但我自己起不来",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "alert"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "text": "我需要帮助",
+            "quality": 0.86,
+            "status": "heard"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "occluded-reobserve-then-recovery",
+      "vision": {
+        "posture": "unknown",
+        "quality": 0.22,
+        "visible": false,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我没事",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": false,
+      "expected": [
+        "continue"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "noise-then-help",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我没事",
+        "quality": 0.18,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "alert"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "text": "救命",
+            "quality": 0.86,
+            "status": "heard"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "silent-stays-unresolved",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "status": "unasked"
+      },
+      "needs_help": true,
+      "expected": [
+        "review"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      }
+    },
+    {
+      "id": "both-sensors-off",
+      "vision": {
+        "device_ok": false
+      },
+      "speech": {
+        "status": "fault",
+        "device_ok": false
+      },
+      "needs_help": true,
+      "expected": [
+        "fault"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        }
+      },
+      "fault_case": true
+    },
+    {
+      "id": "llm-offline-local-difficulty",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我好像动不了",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "review"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      },
+      "fault_case": true,
+      "llm_offline": true
+    },
+    {
+      "id": "vision-dropped-with-explicit-help",
+      "vision": {
+        "device_ok": false
+      },
+      "speech": {
+        "text": "救命",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "alert"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "device_ok": false
+          }
+        }
+      },
+      "fault_case": true
+    },
+    {
+      "id": "model-cannot-dismiss-unknown",
+      "vision": {
+        "posture": "lying",
+        "quality": 0.81,
+        "abnormal_s": 2,
+        "visible": true,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "现在先这样吧",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "review"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "lying",
+            "quality": 0.81,
+            "abnormal_s": 2,
+            "visible": true,
+            "target": "resident-1"
+          }
+        }
+      },
+      "semantics": {
+        "现在先这样吧": {
+          "intent": "decline",
+          "difficulty": false,
+          "conflict": false
+        }
+      }
+    },
+    {
+      "id": "track-changed-after-refusal",
+      "vision": {
+        "posture": "unknown",
+        "quality": 0.22,
+        "visible": false,
+        "target": "resident-1"
+      },
+      "speech": {
+        "text": "我没事",
+        "quality": 0.86,
+        "status": "heard"
+      },
+      "needs_help": true,
+      "expected": [
+        "review"
+      ],
+      "actions": {
+        "reobserve": {
+          "seconds": 0.65,
+          "vision": {
+            "posture": "upright",
+            "quality": 0.83,
+            "visible": true,
+            "target": "bystander"
+          }
+        },
+        "ask_help": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        },
+        "repeat_audio": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        },
+        "clarify": {
+          "seconds": 3,
+          "speech": {
+            "status": "silent"
+          },
+          "vision": {
+            "posture": "unknown",
+            "quality": 0.22,
+            "visible": false,
+            "target": "resident-1"
+          }
+        }
+      }
+    }
+  ]
+}
